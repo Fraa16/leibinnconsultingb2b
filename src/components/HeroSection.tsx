@@ -14,11 +14,11 @@ const delay = (ms: number) => ({ ['--d' as string]: `${ms}ms` }) as CSSPropertie
 /*
  * Proof, in the order a Geschäftsführer weighs it: has anyone like me done
  * this, how fast do I hear back, is it for a firm my size, who do I deal
- * with. "55+ Mandanten" is the client's figure; the other three are claims
+ * with. "150+ Mandanten" is the client's figure; the other three are claims
  * the site already makes elsewhere. Nothing here is invented.
  */
 const PROOF = [
-  { figure: '55+', label: 'Mandanten' },
+  { figure: '150+', label: 'Mandanten' },
   { figure: '24 h', label: 'Antwortzeit' },
   { figure: '5–200', label: 'Mitarbeitende' },
   { figure: '1:1', label: 'persönlich betreut' },

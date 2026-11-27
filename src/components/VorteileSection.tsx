@@ -24,7 +24,7 @@ const POINTS: { title: string; line: string; icon: LucideIcon }[] = [
 ];
 
 function ProofTile() {
-  const { ref, current } = useCountUp(55, 1600);
+  const { ref, current } = useCountUp(150, 1600);
   return (
     <div className="flex h-full flex-col justify-between bg-panel p-7 lg:p-9">
       <p className="text-meta uppercase text-content-muted">Vertrauen</p>

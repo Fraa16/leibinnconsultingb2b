@@ -258,7 +258,7 @@ Salfy, Pluxee) sell. The rules it follows:
 - no em dashes, no reflexive three-item lists, no "nicht nur … sondern auch",
   no hollow intensifiers (spürbar, messbar, nachhaltig, maßgeschneidert)
 - the only new facts about the firm are the ones the client supplied
-  ("55+ Mandanten") or the site already stated (24-hour reply, 5–200
+  ("150+ Mandanten") or the site already stated (24-hour reply, 5–200
   employees, personal support by Cedrik Leibinn); everything else new is
   statutory fact
 - the strongest argument in the market leads where it can: a tax-free euro
